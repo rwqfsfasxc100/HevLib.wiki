@@ -2,7 +2,7 @@
 `HevLib`.`__webtranslate(RepoURL: String)`
 
 > [!WARNING]
-> This function cannot be ran on initialization of the game as it relies upon Autoloads to have been loaded and present to functions
+> This function cannot be ran on initialization of the game using `_init()` as it relies upon Autoloads to have been loaded and present to functions
 
 An example script using the function is as follows
 ```
