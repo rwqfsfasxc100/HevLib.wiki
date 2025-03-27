@@ -1,0 +1,34 @@
+## Syntax
+`HevLib`.`__webtranslate(RepoURL: String)`
+
+An example script using the function is as follows
+```
+extends Node
+
+# Repository URL used. Can have more data, however is considerably faster when it's the root to the repository such as the following example.
+var URL = "https://github.com/rwqfsfasxc100/HevLib"
+
+# Calls the library to be able to utilize it's functions
+var HevLib = preload("res://HevLib/Functions.gd").new()
+
+func exampleFunction():
+    # Calls the WebTranslate function with the desired repository URL
+    HevLib.__webtranslate(URL)
+```
+
+## Setting up the repository
+This function scans the repository's filesystem for an index, in the form of `index.wt`. There can currently be only one index file, as support for multiple is not yet handled. Do not expect one specific file to work if you include multiple.
+
+The index.wt will act as the locator for the root folder, and will load from other files in the same folder as it. An example file can be found in the `webtranslate_test` folder of this repository, and the syntax is as follows:
+```
+delim:<delimiter>
+[selected file A]
+[selected file B]
+...
+[selected file n]
+```
+The only required line is the `delim:` identifier, as whatever follows the colon will be used as the delimiter for the translation file. Anyone familiar with Za'krin's `updateTL()` function will be familiar with it works, as very frequently the `|` character is used for it. There can be no indent after the colon, as it will translate it literally.
+
+The following lines will be the filenames of any files specifically chosen to translate from, in the event that non-translation files are located in the same folder. If none are provided, it will translate from all files in the folder
+
+Each other file (such as the `en.txt` file in the `webtranslate_test` folder) will follow a similar pattern to Za'krin formatted translations due to their prevalence, so should be common to come across.
