@@ -1,5 +1,5 @@
 ## Syntax
-`HevLib`.`__webtranslate(RepoURL: String)`
+`HevLib`.`__webtranslate(URL: String)`
 
 > [!WARNING]
 > This function cannot be ran on initialization of the game using `_init()` as it relies upon Autoloads to have been loaded and present to functions
