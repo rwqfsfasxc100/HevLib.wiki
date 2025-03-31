@@ -18,6 +18,7 @@ func exampleFunction():
     # Calls the WebTranslate function with the desired repository URL
     HevLib.__webtranslate(URL)
 ```
+See [__webtranslate_reset](https://github.com/rwqfsfasxc100/HevLib/wiki/__webtranslate_reset)
 
 > [!NOTE]
 > It's ill-advised to rely upon this to provide all translations, rather to provide corrections. By the time this function finishes fetching and updating translations, many translations on the title screen and child menus may have already been loaded and won't be updated until the game has been restarted. If you want to have them update as soon as the translation has been fetched, consider a constant updater using `TranslationServer.translate()` under a `_process(delta)` or `_physics_process(delta)` loop.
