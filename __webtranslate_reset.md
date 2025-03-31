@@ -1,4 +1,4 @@
-# Syntax
+## Syntax
 `HevLib`.`__webtranslate_reset(URL)
 This resets the translation cache of a given URL. An example script using this function works as follows:
 ```
