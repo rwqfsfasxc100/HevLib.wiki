@@ -6,7 +6,7 @@ These functions *can* provide direct translations from the web, however I would 
 # Tools
 ### [__webtranslate](https://github.com/rwqfsfasxc100/HevLib/wiki/__webtranslate) [FUNCTION]
 Scans a Github repository for a setup translation folder and updates translations from it, while storing to a cache folder to be automatically updated on future startups of the game.
-### __webtranslate_reset [FUNCTION]
+### [__webtranslate_reset](https://github.com/rwqfsfasxc100/HevLib/wiki/__webtranslate_reset) [FUNCTION]
 Clears the translation cache for a repository.
 ### __webtranslate_timed [FUNCTION]
 Functionally identical to __webtranslate, however will repetitively run on a timer, which runs every 30 minutes by default
