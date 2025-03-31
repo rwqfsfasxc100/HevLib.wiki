@@ -21,4 +21,4 @@ func exampleFunction():
     # Calls the WebTranslate function with the desired repository URL
     HevLib.__webtranslate_timed(URL, MINUTES_DELAY)
 ```
-See [__webtranslate](https://github.com/rwqfsfasxc100/HevLib/wiki/__webtranslate)
+See [__webtranslate](https://github.com/rwqfsfasxc100/HevLib/wiki/__webtranslate) for the setup of required files in the repository.
