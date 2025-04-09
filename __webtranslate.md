@@ -21,7 +21,7 @@ func exampleFunction():
 See [__webtranslate_reset](https://github.com/rwqfsfasxc100/HevLib/wiki/__webtranslate_reset) and [__weblate_timed](https://github.com/rwqfsfasxc100/HevLib/wiki/__webtranslate_timed)
 
 > [!NOTE]
-> It's ill-advised to rely upon this to provide all translations, rather to provide corrections. By the time this function finishes fetching and updating translations, many translations on the title screen and child menus may have already been loaded and won't be updated until the game has been restarted. If you want to have them update as soon as the translation has been fetched, consider a constant updater using `TranslationServer.translate()` under a `_process(delta)` or `_physics_process(delta)` loop.
+> It's ill-advised to rely upon this to provide all translations, rather to provide additional translations after release. Overriding pre-existing translations has had finicky and unreliable results. If you want to have translations updated from this only, I would recommend updating the translations using TranslationServer.translate() under a _process(delta) or _physics_process(delta) loop.
 
 ## Setting up the repository
 This function scans the repository's filesystem for an index, in the form of `index.wt`. There can currently be only one index file, as support for multiple is not yet handled. Do not expect one specific file to work if you include multiple.
