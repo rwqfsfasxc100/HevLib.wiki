@@ -45,3 +45,30 @@ The current additive tags are as follows:
 * LIDAR - LIDAR
 * RECON_DRONE - Reconnaisance Drone
 
+The current subtractive tags are as follows:
+
+* NOT_HARDPOINT_LOW_STRESS - Any low-stress hardpoint
+* NOT_HARDPOINT_HIGH_STRESS - Any high-stress hardpoint
+* NOT_HARDPOINT_SPINAL - Any spinal hardpoint
+* NOT_HARDPOINT_LEFT - Any left hardpoint
+* NOT_HARDPOINT_RIGHT - Any right hardpoint
+* NOT_HARDPOINT_CENTER - Any central hardpoint
+* NOT_HARDPOINT_DOCKING_BAY - A docking-bay type hardpoint
+* NOT_HARDPOINT_DRONE_POINT - A drone hardpoint
+* NOT_HARDPOINT_DRONE_EMITTER - Any drone equipment
+* NOT_HARDPOINT_TURRET - Any turreted equipment
+* NOT_HARDPOINT_CRADLE - Any cradled equipment
+* NOT_HARDPOINT_CARGO_CONTAINER - Any cargo container like equipment
+* NOT_HARDPOINT_MINING_COMPANION - Any mining companion like equipment
+* NOT_HARDPOINT_IMPACT_ABSORBER - Any impact absorber like equipment
+* NOT_HARDPOINT_FRONT_FACING_WEAPON - Any front-facing equipment
+* NOT_HARDPOINT_PLASMA_THROWER - Any plasma thrower equipment
+* NOT_HARDPOINT_MANIPULATION_ARM - Any manipulator
+* NOT_HARDPOINT_MASS_DRIVER - Any mass driver equipment
+* NOT_HARDPOINT_RAILGUN - Any railgun like equipment
+* NOT_HARDPOINT_COILGUN - Any coilgun like equipment
+* NOT_HARDPOINT_IRON_THROWER - Any iron thrower like equipment
+* NOT_HARDPOINT_MINING_LASER - Any mining laser like equipment
+* NOT_HARDPOINT_MICROWAVE - Any microwave emitter like equipment
+* NOT_HARDPOINT_SYNCHROTRON - Any synchrotron like equipment
+* NOT_HARDPOINT_BEACON - Any beacon like equipment
