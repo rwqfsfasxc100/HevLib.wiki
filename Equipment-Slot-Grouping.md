@@ -47,14 +47,9 @@ The current additive tags are as follows:
 
 The current subtractive tags are as follows:
 
-* NOT_HARDPOINT_LOW_STRESS - Any low-stress hardpoint
-* NOT_HARDPOINT_HIGH_STRESS - Any high-stress hardpoint
-* NOT_HARDPOINT_SPINAL - Any spinal hardpoint
 * NOT_HARDPOINT_LEFT - Any left hardpoint
 * NOT_HARDPOINT_RIGHT - Any right hardpoint
 * NOT_HARDPOINT_CENTER - Any central hardpoint
-* NOT_HARDPOINT_DOCKING_BAY - A docking-bay type hardpoint
-* NOT_HARDPOINT_DRONE_POINT - A drone hardpoint
 * NOT_HARDPOINT_DRONE_EMITTER - Any drone equipment
 * NOT_HARDPOINT_TURRET - Any turreted equipment
 * NOT_HARDPOINT_CRADLE - Any cradled equipment
