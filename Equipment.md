@@ -8,5 +8,5 @@ Converts a dictionary containing common equipment data to a dictionary that can 
 __make_slot [FUNCTION]
 Converts a dictionary containing common slot data to a dictionary that can be read by the library to add equipment slots
 
-# [Equipment Grouping](https://github.com/rwqfsfasxc100/HevLib/wiki/Equipment-Slot-Grouping)
+# [Equipment Slot Grouping](https://github.com/rwqfsfasxc100/HevLib/wiki/Equipment-Slot-Grouping)
 Equipment can be assigned to various groups that allows equipment and slots to systematically have equipment be assigned to it without the need for direct interactions. This can be handy for mods to have equipment added to another mod's slot without the need for directly supporting it.
