@@ -1,6 +1,6 @@
 This page covers all slot tags provided by this mod. Do note that you do not need to follow these tags, however, do note that they are case-sensitive, so please double check these if an equipment item isn't showing up where it should.
 
-Tags are split into two categories: additive and subtractive. Additive tags will make any equipment items with the tag eligible to be applied to the slot. Conversely, a subtractive tag will make it ineligible for any eligible slots that have the same subtractive tag.
+Tags are split into two categories: additive and subtractive. Additive tags will make any equipment items with the tag eligible to be applied to the slot. Conversely, a subtractive tag will make it ineligible for any eligible slots that have the respective additive tag.
 
 The current additive tags are as follows:
 
