@@ -11,6 +11,7 @@ The current additive tags are as follows:
 * HARDPOINT_LEFT - Any left hardpoint
 * HARDPOINT_RIGHT - Any right hardpoint
 * HARDPOINT_CENTER - Any central hardpoint
+* HARDPOINT_SIDE - Any hardpoint with side access
 * HARDPOINT_DOCKING_BAY - A docking-bay type hardpoint
 * HARDPOINT_DRONE_POINT - A drone hardpoint
 * HARDPOINT_DRONE_EMITTER - Any drone equipment
@@ -50,6 +51,7 @@ The current subtractive tags are as follows:
 * NOT_HARDPOINT_LEFT - Any left hardpoint
 * NOT_HARDPOINT_RIGHT - Any right hardpoint
 * NOT_HARDPOINT_CENTER - Any central hardpoint
+* NOT_HARDPOINT_SIDE - Any hardpoint with side access
 * NOT_HARDPOINT_DRONE_EMITTER - Any drone equipment
 * NOT_HARDPOINT_TURRET - Any turreted equipment
 * NOT_HARDPOINT_CRADLE - Any cradled equipment
