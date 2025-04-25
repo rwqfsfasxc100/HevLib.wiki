@@ -5,7 +5,7 @@ Equipment(.gd) is a pointer that provides functions that convert a dictionary of
 [__make_equipment](https://github.com/rwqfsfasxc100/HevLib/wiki/__make_equipment) [FUNCTION]
 Converts a dictionary containing common equipment data to a dictionary that can be read by the library to add equipment to slots
 
-__make_slot [FUNCTION]
+[__make_slot](https://github.com/rwqfsfasxc100/HevLib/wiki/__make_slot) [FUNCTION]
 Converts a dictionary containing common slot data to a dictionary that can be read by the library to add equipment slots
 
 # [Equipment Slot Grouping](https://github.com/rwqfsfasxc100/HevLib/wiki/Equipment-Slot-Grouping)
