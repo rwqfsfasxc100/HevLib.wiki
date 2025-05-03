@@ -36,7 +36,7 @@ var equipment_item = {
 	"installedColor":Color(0.0, 1.0, 0.0, 1.0), # The colour of the icon when installed to the ship. Defaults to Color(0.0, 1.0, 0.0, 1.0)
 	"disabledColor":Color(0.2, 0.2, 0.2, 1.0), # The colour of the icon when unable to be installed to the ship. Defaults to Color(0.2, 0.2, 0.2, 1.0)
 	"slots":[], # The node names of the slots that will always have this item added to. These take preference and cannot be overwritten by tags. Defaults to []
-	"slot_groups":[] # The group tags that the equipment will also check for in the slots not defined in slots. Check the grouping page (found at https://github.com/rwqfsfasxc100/HevLib/wiki/Equipment-Slot-Grouping) for more information on tags, or ask me in the discord for more help. Defaults to []
+	"slot_groups":{} # A dictionary containing tags that define behaviour to be placed into applicable equipment slots. The `slots` tag will always override these, however it requires knowledge of applicable slots. Check the grouping page (found at https://github.com/rwqfsfasxc100/HevLib/wiki/Equipment-Slot-Grouping) for more information on tags, or ask me in the discord for more help. Defaults to {}
 }
 
 # Function will be called on ready as an example. 
