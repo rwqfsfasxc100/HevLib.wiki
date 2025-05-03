@@ -98,14 +98,30 @@ var EQUIPMENT_TAGS = {}
 # Variable used to hold the new tags
 # This can be done anywhere, just is done like this for convenience
 var new_equipment_tags = {
+	# Generic tag type system used for determining the slot behaviour (e.g. HARDPOINT, CARGO_BAY, NANODRONE_STORAGE, etc.)
 	"slot_types":[
+		"CARGO_BAY_ACCESSORIES"
 	],
-	
-	
-	
-	
-	
-	
+	# Tags used to determine what the equipment is (e.g. EQUIPMENT_CARGO_CONTAINER, EQUIPMENT_MASS_DRIVERS, EQUIPMENT_MICROWAVES, etc.)
+	"equipment_types":[
+		"EQUIPMENT_CARGO_HOLD_KIT"
+	],
+	# Tags used to determine an equipment's alignment (e.g. ALIGNMENT_RIGHT, ALIGNMENT_CENTER, etc.)
+	"alignments":[
+		"ALIGNMENT_BACK"
+	],
+	# Tag used to define a pre-set of `equipment_type` tags (e.g. HARDPOINT_LOW_STRESS, HARDPOINT_DOCKING_BAY, HARDPOINT_SPINAL)
+	# Recommended to be used in conjunction with an `hardpoint_defaults` entry, as will otherwise be an empty array
+	"hardpoint_types":[
+		"HARDPOINT_TURRET"
+	],
+	# List of hardpoint types with equipment type tags to be assigned to them
+	"hardpoint_defaults":{
+		"HARDPOINT_TURRET":[
+			"EQUIPMENT_TURRETS",
+			"EQUIPMENT_NANODRONES"
+		]
+	}
 }
 ```
 
