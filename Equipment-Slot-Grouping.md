@@ -65,12 +65,47 @@ Equipment type tags - these tags represent the equipment types that can be fitte
 
 The hardpoint type tag defaults can have tags added to or removed from them for a specific slot. These are done through the `equipment_overrides` tag, which is a dictionary split between two arrays of an `additives` tag and a `subtractives` tag, with self-explanatory names. Each array will contain strings of the equipment tags that would want to be added to or removed from a slot's capabilities.
 
-An example dictionary for adding slots is as follows. These examples are taken from how they're assigned via this mod.
+An example script for adding slots is as follows. These examples are taken from how they're assigned via this mod.
 ```
-{
+extends Node
+
+# Variable that is fetched by this library to add slots to.
+var SLOT_TAGS = {}
+
+# Working when the script is ready
+func _ready():
+	SLOT_TAGS = new_slot_tags
+
+# Variable used for the new tags
+# This can be done anywhere, just is done here to be made easiest
+var new_slot_tags = {
 	"RightRearSlot":{"slot_type":"HARDPOINT","hardpoint_type":"HARDPOINT_LOW_STRESS","hardpoint_alignment":"ALIGNMENT_RIGHT","equipment_overrides":{"subtractives":["EQUIPMENT_MASS_DRIVERS","EQUIPMENT_IRON_THROWERS","EQUIPMENT_MINING_LASERS","EQUIPMENT_MICROWAVES","EQUIPMENT_SYNCHROTRONS","EQUIPMENT_BEACON"]}},
 	"LeftBay1":{"slot_type":"HARDPOINT","hardpoint_type":"HARDPOINT_DOCKING_BAY","hardpoint_alignment":"ALIGNMENT_LEFT","equipment_overrides":{"additives":["EQUIPMENT_BEACON"]}},
 	"LeftHighStress":{"slot_type":"HARDPOINT","hardpoint_type":"HARDPOINT_HIGH_STRESS","hardpoint_alignment":"ALIGNMENT_LEFT"},
+}
+```
+
+Slot tags themselves can be added to, and used by your mod or another's mod, and can be done in your mod main as follows
+```
+extends Node
+
+# Variable used by this library to add new tags
+var EQUIPMENT_TAGS = {}
+
+
+
+
+# Variable used to hold the new tags
+# This can be done anywhere, just is done like this for convenience
+var new_equipment_tags = {
+	"slot_types":[
+	],
+	
+	
+	
+	
+	
+	
 }
 ```
 
