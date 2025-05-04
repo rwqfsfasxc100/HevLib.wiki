@@ -63,6 +63,8 @@ Equipment type tags - these tags represent the equipment types that can be fitte
 * EQUIPMENT_MICROWAVES
 * EQUIPMENT_SYNCHROTRONS
 
+System tags - a unique tag side, these tags are used purely in the adding and processing of a slot. It stores the desired system identifier of the slot, and is generally desired to be added as well. Normally it copies from the system identifier of the slot, however it's very recommended to be added as well to act as a default
+
 The hardpoint type tag defaults can have tags added to or removed from them for a specific slot. These are done through the `equipment_overrides` tag, which is a dictionary split between two arrays of an `additives` tag and a `subtractives` tag, with self-explanatory names. Each array will contain strings of the equipment tags that would want to be added to or removed from a slot's capabilities.
 
 An example script for adding slots is as follows. These examples are taken from how they're assigned via this mod.
@@ -79,9 +81,9 @@ func _ready():
 # Variable used for the new tags
 # This can be done anywhere, just is done here to be made easiest
 var new_slot_tags = {
-	"RightRearSlot":{"slot_type":"HARDPOINT","hardpoint_type":"HARDPOINT_LOW_STRESS","hardpoint_alignment":"ALIGNMENT_RIGHT","equipment_overrides":{"subtractives":["EQUIPMENT_MASS_DRIVERS","EQUIPMENT_IRON_THROWERS","EQUIPMENT_MINING_LASERS","EQUIPMENT_MICROWAVES","EQUIPMENT_SYNCHROTRONS","EQUIPMENT_BEACON"]}},
-	"LeftBay1":{"slot_type":"HARDPOINT","hardpoint_type":"HARDPOINT_DOCKING_BAY","hardpoint_alignment":"ALIGNMENT_LEFT","equipment_overrides":{"additives":["EQUIPMENT_BEACON"]}},
-	"LeftHighStress":{"slot_type":"HARDPOINT","hardpoint_type":"HARDPOINT_HIGH_STRESS","hardpoint_alignment":"ALIGNMENT_LEFT"},
+	"RightRearSlot":{"slot_type":"HARDPOINT","hardpoint_type":"HARDPOINT_LOW_STRESS","hardpoint_alignment":"ALIGNMENT_RIGHT","equipment_overrides":{"subtractives":["EQUIPMENT_MASS_DRIVERS","EQUIPMENT_IRON_THROWERS","EQUIPMENT_MINING_LASERS","EQUIPMENT_MICROWAVES","EQUIPMENT_SYNCHROTRONS","EQUIPMENT_BEACON"]},"system_slot":"weaponSlot.rightBack.type"},
+	"LeftBay1":{"slot_type":"HARDPOINT","hardpoint_type":"HARDPOINT_DOCKING_BAY","hardpoint_alignment":"ALIGNMENT_LEFT","equipment_overrides":{"additives":["EQUIPMENT_BEACON"]},"system_slot":"weaponSlot.leftBay1.type"},
+	"LeftHighStress":{"slot_type":"HARDPOINT","hardpoint_type":"HARDPOINT_HIGH_STRESS","hardpoint_alignment":"ALIGNMENT_LEFT"},"system_slot":"weaponSlot.mainLeft.type"
 }
 ```
 
