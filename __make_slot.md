@@ -19,7 +19,7 @@ var equipment_slot = {
 	"slot_node_name":"MISSING_SLOT_NAME", # The node name used for equipment to add to. Same data used for the slots array in __make_equipment. Defaults to "MISSING_SLOT_NAME"
 	"slot_displayName":"SLOT_MISSING_DATA", # The translation string used for the slot in the equipment menu. Defaults to "SLOT_MISSING_DATA"
 	"slot_groups":{}, # The group tags that the equipment will also check for in the slots not defined in slots. Check the grouping page (found at https://github.com/rwqfsfasxc100/HevLib/wiki/Equipment-Slot-Grouping) for more information on tags, or ask me in the discord for more help. Defaults to {}
-	"has_none":true, # Whether the slot will have an empty or "none" equipment option. Defaults to true
+	"has_none":true, # Whether the slot will have an empty or "none" equipment option. This is the generic none option seen on hardpoints, if you want a custom none object with specific text and manuals (e.g. cover for projectile magazine for mass driver ammo), you will need to make it yourself. Defaults to true
 	"always_display":true, # Whether the slot will always display regardless of whether the ship has a node with the system_slot on it. Defaults to true
 	"restrict_type":"", # Restricts the ship type to that of the reactor type. Vanilla currently accepts "fission" and "fusion". Leave blank for all ships to use it. Defaults to ""
 	"open_by_default":false, # Whether the slot should be open when opening the equipment menu. Defaults to false
