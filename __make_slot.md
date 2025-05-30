@@ -42,8 +42,7 @@ var Equipment = preload("res://HevLib/pointers/Equipment.gd")
 # Requires the ADD_EQUIPMENT_SLOTS variable to be set up
 # Check the documentation JSON for usage
 func addEquipmentSlot(slot_data: Dictionary):
-	var slot = Equipment.__make_slot(slot_data)
-	ADD_EQUIPMENT_SLOTS.append(slot)
+	ADD_EQUIPMENT_SLOTS.append(slot_data)
 ```
 
 Having addEquipmentSlot do a lot of the work for you is a handy tool, but not required. The only necessary part is the ADD_EQUIPMENT_SLOTS variant being in the ModMain.gd file, and as an array of viable dictionaries, as this variant is what the library checks for.
