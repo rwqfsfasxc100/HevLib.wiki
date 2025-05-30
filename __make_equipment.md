@@ -51,7 +51,6 @@ var Equipment = preload("res://HevLib/pointers/Equipment.gd")
 
 # Helper function that formats and appends the data provided to the variant
 func addEquipmentItem(item_data: Dictionary):
-	var equipment = Equipment.__make_equipment(item_data)
-	ADD_EQUIPMENT_ITEMS.append(equipment)
+	ADD_EQUIPMENT_ITEMS.append(item_data)
 ```
 Having addEquipmentItem do a lot of the work for you is a handy tool, but not required. The only necessary part is the ADD_EQUIPMENT_ITEMS variant being in the ModMain.gd file, and as an array of viable dictionaries, as this variant is what the library checks for.
