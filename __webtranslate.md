@@ -1,8 +1,8 @@
 ## Syntax
-`HevLib`.`__webtranslate(URL: String)`
+`HevLib`.`__webtranslate(URL: String, fallback: Array = [], file_check: String = "")`
 
 > [!WARNING]
-> This function cannot be ran on initialization of the game using `_init()` as it relies upon Autoloads to have been loaded and present to functions
+> This function cannot be run on the initialisation of the game using `_init()` as it relies upon Autoloads to have been loaded and present to functions
 
 An example script using the function is as follows
 ```
@@ -11,8 +11,11 @@ extends Node
 # Repository URL used. Can have more data, however is considerably faster when it's the root to the repository such as the following example.
 var URL = "https://github.com/rwqfsfasxc100/HevLib"
 
-# Fallback translations to use instead if the files cannot be fetched
-var fallback = ["res://Mod_Name/i18n/en.txt", "res://Mod_Name/texts/jp.txt"]
+# Fallback translations to use instead if the files cannot be fetched. 
+# Each entry in the array can be either a string or an array. Strings will define the translation file path, and default the CSV delimiter to `|`, while an array will have the URL string in index 0 and the delimiter string in index 1
+var fallback = ["res://Mod_Name/i18n/en.txt", ["res://Mod_Name/texts/jp.txt","|"]]
+
+# File check is a string of a filepath that WebTranslate will check to see if the file exists. If the file doesn't exist, the 
 
 # Calls the library to be able to utilize it's functions
 var HevLib = preload("res://HevLib/Functions.gd").new()
