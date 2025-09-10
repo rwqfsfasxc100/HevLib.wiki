@@ -5,6 +5,10 @@ The wiki is to cover the more intricate functions of this library.
 ## EquipmentDriver
 A collection of processes that the library performs, which makes the addition of equipment to the game considerably easier to do, alongside allowing for compatibility between mods that were historically mutually exclusive.
 
+Most mods will make use of this functionality considering the rest of the library is for niche programmatic use, so this section will be a bit more thouroughly fleshed out, however if any part is confusing, missing, or otherwise incorrect, please make an issue so I can rectify it asap.
+
+
+
 ## Pointers
 These are files that group common functions together to be called at any point in a script. Files are located at `res://HevLib/pointers/`, and can be called by using `preload()` or `load()` (`preload()` is preferred as 99% of functions can be autocompleted, especially considering all functions start with a double underscore (`__`), however there are some exceptions that have to be manually written).
 
