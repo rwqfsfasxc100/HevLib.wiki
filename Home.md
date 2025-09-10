@@ -5,7 +5,7 @@ The wiki is to cover the more intricate functions of this library.
 ## EquipmentDriver
 A collection of processes that the library performs, which makes the addition of equipment to the game considerably easier to do, alongside allowing for compatibility between mods that were historically mutually exclusive.
 
-Most mods will make use of this functionality considering the rest of the library is for a more niche programmatic use, so this section will be a bit more thouroughly fleshed out, however if any part is confusing, missing, or otherwise incorrect, please make an issue so I can rectify it asap.
+Most mods will make use of this functionality, considering the rest of the library is for a more niche programmatic use, so this section will be a bit more thoroughly fleshed out; however, if any part of the wiki is confusing, missing, or otherwise incorrect, please make an issue so I can rectify it asap.
 
 
 
