@@ -1,6 +1,6 @@
 # EquipmentDriver & Child Modules
 
-EquipmentDriver is a module built into HevLib that allows for equipment and slots to be easily added into the Equipment menu without tediously modifying the `Upgrades.tscn` & related files as most mods would have done previously. All files related to this module are stored in a folder named `HEVLIB_EQUIPMENT_DRIVER_TAGS`. This has to be a second-generation folder, i.e. `res://<Mod Folder>/HEVLIB_EQUIPMENT_DRIVER_TAGS/`. If it is a first generation or third generation or beyond, it will not register.
+EquipmentDriver is a module built into HevLib that allows for equipment and slots to be easily added into the Equipment menu without tediously modifying the `Upgrades.tscn` & related files as most mods would have done previously. All files related to this module are stored in a folder named `HEVLIB_EQUIPMENT_DRIVER_TAGS`. This has to be a second-generation folder, i.e. `res://<Mod Folder>/HEVLIB_EQUIPMENT_DRIVER_TAGS/`. If the folder is a first generation, or third generation or beyond, it will not register.
 
 This module also helps keep compatability with mods, due to all equipment added by mods being handled in one go, it forfeits the need to make sure that previous modifications are done properly.
 
