@@ -2,7 +2,7 @@
 
 EquipmentDriver is a module built into HevLib that allows for equipment and slots to be easily added into the Equipment menu without tediously modifying the `Upgrades.tscn` & related files as most mods would have done previously. All files related to this module are stored in a folder named `HEVLIB_EQUIPMENT_DRIVER_TAGS`. This has to be a second-generation folder, i.e. `res://<Mod Folder>/HEVLIB_EQUIPMENT_DRIVER_TAGS/`. If the folder is a first generation, or third generation or beyond, it will not register.
 
-This module also helps keep compatability with mods, due to all equipment added by mods being handled in one go, it forfeits the need to make sure that previous modifications are done properly.
+This module also helps keep compatibility with mods, due to all equipment added by mods being handled in one go, it forfeits the need to make sure that previous modifications are done properly.
 
 ## EquipmentDriver
 
@@ -14,7 +14,7 @@ This file stores information about equipment desired to be added. It is almost e
 
 * Required values:
 These are the bare minimum properties that have to be set to allow for equipment to be added.
-	* `system` (type: `String`) - This is the identification string used to ensure that the equipment can be referenced properly. This is also used for naming conventions if those are not explicitely set
+	* `system` (type: `String`) - This is the identification string used to ensure that the equipment can be referenced properly. This is also used for naming conventions if those are not explicitly set
 	* `equipment_type` (type: `String`) - This determines the type of equipment. This is used later in the slot addition process to allow the same slot type to permit different equipment if desired. Equipment types added by the library can be found in a later section, however a mod can add additional equipment types in post.
 	* `slot_type` (type: `String`) - This determines the type of slot that the equipment can appear in. Slot types added by the library can be found in a later section, however a mod can add additional slot types in post.
 
