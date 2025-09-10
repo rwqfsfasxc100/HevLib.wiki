@@ -18,6 +18,8 @@ A pointer exists in the folder to purely aide with the development of mods with 
 This pointer can be accessed like any other pointer would, and provides the following functions:
 * `__get_lib_variables()` - Likely the only function useful outside of information on the library, this fetches all data from the library's variable node at the time it was run.
 * `__get_lib_pointers(return_as_full_path: bool = false)` - returns an array of the pointer filenames, with the optional boolean converting them to full res:// paths
+* `__get_pointer_functions(pointer: String)` - returns the function list of a pointer. Pointer string can be any level of accessing the pointer (just filename, or partial / full paths to it), however it needs the exact filename and extension (e.g. `FileAccess.gd`)
+* `__get_library_functionality` - returns a dictionary containing `__get_pointer_functions` being iterated on all pointers from `__get_lib_pointers`. Useful if you want everything at once
 
 A Node is added to the root after the Autoloads have been properly initialized, which provides a few variables that are used by some functions and can be helpful to get.
 
