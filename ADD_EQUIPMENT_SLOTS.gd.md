@@ -1,5 +1,7 @@
 This file stores information about slots to be added. This module has a few extra built-in parameters that the driver uses than the equipment addition process.
 
+Data for the slots are stored in constants to make data retrieval efficient and quick (e.g. const EXAMPLE_SLOT = {}, const TEST_SLOT = {}). The names of the constants do not matter. Do note that if any constant isn't formatted properly, it may cause severe issues.
+
 * Required values:
 These are the values required to ensure that a slot gets added.
 	* `system_slot` (type: `String`) - This is the slot type that gets translated onto the ship's configuration. Note: All hardpoint slots start with `weaponSlot`. (for example, `weaponSlot.main.type` is the vanilla slot for the high stress hardpoint, `aux.power` is the vanilla slot for AUX units, and `cargo.equipment` is the vanilla slot for baffles and MPUs)
