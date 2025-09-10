@@ -1,4 +1,6 @@
-This file stores information about equipment desired to be added. It is almost equivalent in potential to directly modifying a `SystemShipUpgradeUI.tscn` instance, however they use snake case rather than camel case, and with the added restriction that it can only use properties existing in the vanilla scene or provided by the library (however, if you feel there is functionality that could be beneficial to add, write up an issue for it and I'll give it a look). Data for the equipment items is stored in constants to make data retrieval efficient and quick, and the names of the constants do not matter. Do note that if any constant isn't formatted properly, it may cause severe issues.
+This file stores information about equipment desired to be added. It is almost equivalent in potential to directly modifying a `SystemShipUpgradeUI.tscn` instance, however they use snake case rather than camel case, and with the added restriction that it can only use properties existing in the vanilla scene or provided by the library (however, if you feel there is functionality that could be beneficial to add, write up an issue for it and I'll give it a look). 
+
+Data for the equipment items is stored in constants to make data retrieval efficient and quick (e.g. `const EXAMPLE_EQUIPMENT = {}`, `const TEST_EQUIPMENT = {}`). The names of the constants do not matter. Do note that if any constant isn't formatted properly, it may cause severe issues.
 
 
 * Required values:
