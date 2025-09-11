@@ -32,6 +32,8 @@ This file contains a singular array constant with the desired order of slots. Th
 
 [More information is on it's dedicated page](https://github.com/rwqfsfasxc100/HevLib/wiki/SLOT_ORDER.gd)
 
+### [SLOT_TAGS.gd](https://github.com/rwqfsfasxc100/HevLib/wiki/SLOT_TAGS.gd)
 
+Slot tags work with a similar format to the `ADD_EQUIPMENT_SLOTS.gd` system, however everything is contained in a single dictionary. It's used to modify the tags of a slot through the slot defaults tagging system, however it currently only works to modify existing defaults, and by which can only modify them through the `override_additive` and `override_subtractive` tags.
 
-
+[More information is on it's dedicated page](https://github.com/rwqfsfasxc100/HevLib/wiki/SLOT_TAGS.gd)
