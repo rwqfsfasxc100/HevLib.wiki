@@ -20,13 +20,13 @@ This file stores information about slots to be added. This module has a few extr
 
 [More information is on it's dedicated page](https://github.com/rwqfsfasxc100/HevLib/wiki/ADD_EQUIPMENT_SLOTS.gd)
 
-### EQUIPMENT_TAGS.gd
+### [EQUIPMENT_TAGS.gd](https://github.com/rwqfsfasxc100/HevLib/wiki/EQUIPMENT_TAGS.gd)
 
 This file defines several of the properties used by equipment and slots. It lets you add to the list of `slot_types`, `equipment_types`, `alignments`, `hardpoint_types`, `slot_defaults`. Do note that if the tag exists already, it will be skipped even if it would have changed something.
 
 [More information is on it's dedicated page](https://github.com/rwqfsfasxc100/HevLib/wiki/EQUIPMENT_TAGS.gd)
 
-### SLOT_ORDER.gd
+### [SLOT_ORDER.gd](https://github.com/rwqfsfasxc100/HevLib/wiki/SLOT_ORDER.gd)
 
 This file contains a singular array constant with the desired order of slots. They will still be positioned nearby other slots with the same `system_slot` prefix, however this orders them at the bottom in the order they appear in the list. If not stated here, and multiple slots added are grouped together, they will be arbritrarily sorted due to the inability to get data in a consistently sequential order.
 
