@@ -37,3 +37,16 @@ This file contains a singular array constant with the desired order of slots. Th
 Slot tags work with a similar format to the `ADD_EQUIPMENT_SLOTS.gd` system, however everything is contained in a single dictionary. It's used to modify the tags of a slot through the slot defaults tagging system, however it currently only works to modify existing defaults, and by which can only modify them through the `override_additive` and `override_subtractive` tags.
 
 [More information is on it's dedicated page](https://github.com/rwqfsfasxc100/HevLib/wiki/SLOT_TAGS.gd)
+
+## WeaponSlotDriver
+
+WeaponSlotDriver is a submodule used to handle any interactions with WeaponSlot nodes, which means hardpoint-based equipment. It makes the process of adding to or modifying child nodes of the WeaponSlot nodes in ships. 
+
+These modules work in a hierarchical fashion, where one level will make changes to the previous on a smaller level to produce the desired result. The current order is as follows:
+1. `WEAPONSLOT_ADD.gd` Adding of equipment nodes and global modifications
+2. `WEAPONSLOT_MODIFY_TEMPLATES.gd` Adding of equipment to template groups and modifying them globally
+3. `WEAPONSLOT_MODIFY.gd` Modification of equipment globally after grouping
+4. `WEAPONSLOT_SHIP_TEMPLATES.gd` Modification of equipment groups on a per-ship basis
+5. `WEAPONSLOT_SHIP_MODIFY.gd` Modification of equipment individually on a per-ship basis 
+
+
