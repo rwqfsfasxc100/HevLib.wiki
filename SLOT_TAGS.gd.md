@@ -5,8 +5,7 @@ The `override_additive` and `override_subtractive` tags are formatted like usual
 An example is as follows:
 ```
 const SLOT_TAGS = {
-	"MiddleRightWeaponSlot":{"override_subtractive":["EQUIPMENT_BEACON","EQUIPMENT_CARGO_CONTAINER","EQUIPMENT_MINING_COMPANION","EQUIPMENT_IMPACT_ABSORBER"]}
-},
+	"MiddleRightWeaponSlot":{"override_subtractive":["EQUIPMENT_BEACON","EQUIPMENT_CARGO_CONTAINER","EQUIPMENT_MINING_COMPANION","EQUIPMENT_IMPACT_ABSORBER"]},
 	"LeftBay1":{"override_additive":["EQUIPMENT_BEACON"]}
 }
 ```
