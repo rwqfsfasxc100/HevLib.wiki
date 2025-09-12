@@ -10,7 +10,9 @@ Most mods will make use of this functionality, considering the rest of the libra
 [Setup and usage instructions can be found on it's dedicated page.](https://github.com/rwqfsfasxc100/HevLib/wiki/EquipmentDriver)
 
 ## Pointers
-These are files that group common functions together to be called at any point in a script. Files are located at `res://HevLib/pointers/`, and can be called by using `preload()` or `load()` (`preload()` is preferred as 99% of functions can be autocompleted, especially considering all functions start with a double underscore (`__`), however there are some exceptions that have to be manually written).
+These are files that group common functions together to be called at any point in a script. Files are located at `res://HevLib/pointers/`, and can be called by using `preload()` or `load()` 
+> [!WARNING]
+> `load()` is preferred for ModMain cases. Using `preload()` does allow for functions to be autocompleted, which is useful and preferred for most body scripts, especially considering all functions start with a double underscore (`__`), however a script will fail to even initialize if a resource loaded by `preload()` fails to initialize or does not exist, which makes it especially hard to ensure the library is correctly installed for mods (see mod checker scripts).
 
 [A list of all pointers with brief descriptions can be found on its page here.](https://github.com/rwqfsfasxc100/HevLib/wiki/Pointers)
 
