@@ -49,4 +49,8 @@ These modules work in a hierarchical fashion, where one level will make changes 
 4. `WEAPONSLOT_SHIP_TEMPLATES.gd` Modification of equipment groups on a per-ship basis
 5. `WEAPONSLOT_SHIP_MODIFY.gd` Modification of equipment individually on a per-ship basis 
 
+## AuxPowerDriver
 
+AuxPowerDriver is a submodule used to add aux units to the ship. It currently allows you to make new units based off of the vanilla MPDG and SMES unit templates. No custom units are planned, however if there's enough demand it will be a possibility.
+
+[More information is on it's dedicated page](https://github.com/rwqfsfasxc100/HevLib/wiki/AUX_POWER_SLOT.gd)
