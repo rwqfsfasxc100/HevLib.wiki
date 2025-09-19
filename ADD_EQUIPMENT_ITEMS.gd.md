@@ -35,7 +35,8 @@ These are properties that add more information to the equipment, a majority alre
 
 * Shorthands
 These are shorthand methods to invoke sub modules during the process of adding equipment to slots. These are used to make it quicker to write the operations, however if the full module is still needed to be invoked, it's still more effective to write all calls to the module in the space. The only differences are that shorthands always set the `repairReplacementPrice` property to the `price` value, and the `systemName` property to the `system` value, both to keep consistency between equipment in the menu and what is installed to the ship.
-	* `weapon_slot` (type: `Dictionary`) - A shorthand to invoke the WeaponSlotDriver module. The input dictionary is equivalent to it. See the section on WeaponSlotDriver for more information.
+	* `weapon_slot` (type: `Dictionary`) - A shorthand to invoke the WeaponSlotDriver module. The input dictionary is equivalent to it. See the section on WeaponSlotDriver for more information. Applicable only for `HARDPOINT` slot types.
+        * `auxiliary_power_unit` (type: `Dictionary`) - A shorthand to invoke the AuxPowerDriver module. The input dictionary is equivalent to it. See the section on AuxPowerDriver for more information. Applicable only for `AUX_POWER_SLOT` slot types.
 
 #### Examples
 
