@@ -21,6 +21,7 @@ These are the values required to ensure that a slot gets added.
 	* `restriction` (type: `String`, default: `""`) - Respective for the restriction tag with equipment. If set, only matching equipment with either no restriction or an equal match will show. 
 	* `override_additive` (type: `PoolStringArray`, default: `[]`) - An array of equipment types that will be allowed onto the slot ontop of equipment in the slot_type/hardpoint_type default.
 	* `override_subtractive` (type: `PoolStringArray`, default: `[]`) - An array of equipment types that will be removed from a slot. This is performed after override_additive, so will take priority. Allows for equipment to be removed from a slot's default or added by other mods in post.
+	* `restrict_hold_type` (type: `String`, default: `""`) - A string determining the base processed hold type of the ship. If not left blank or omitted, this slot will only appear on ships with a matching processed hold type, and is not case sensitive. By default, vanilla provides the following three hold types: `divided` (each ore type has an individual storage), `mono` (can only hold one ore type), and `amorphic` (can hold any variable amount of ore up until the total is equal to the hold capacity) 
 
 #### Examples
 
