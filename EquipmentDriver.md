@@ -59,19 +59,19 @@ AuxPowerDriver is a submodule used to add aux units to the ship. It currently al
 
 ShipModificationDriver is a submodule used to modify or add parts to the ship scene when being loaded. It aims to provide a more streamlined method to adding nodes to a ship without the need to instance the entire scene, as well as making for a uniform approach to modifying the processed storage amount, processed hold type, mass driver magazine, nanodrone component storage, propellant tank, ship mass, as well as crew space and morale.
 
-### MODIFY_INTERNALS.gd
+### [MODIFY_INTERNALS.gd](https://github.com/rwqfsfasxc100/HevLib/wiki/MODIFY_INTERNALS.gd)
 
 This file is used to make modifications to internal stat values that do not have a physical presence usually. These are appended to the ship whenever any valid equipment is installed to the ship. Do note that it'll only count each equipment once.
 
-[More information is on it's dedicated page]()
+[More information is on it's dedicated page](https://github.com/rwqfsfasxc100/HevLib/wiki/MODIFY_INTERNALS.gd)
 
-### NODE_DEFINITIONS.gd
+### [NODE_DEFINITIONS.gd](https://github.com/rwqfsfasxc100/HevLib/wiki/NODE_DEFINITIONS.gd)
 
 This file is used to initiate nodes to be added to vessels with `SHIP_NODE_REGISTER.gd`. This is where you define the filepath to the scene to add, the position data (if the node has/needs position data), finalizing default properties, and any ships that will refuse to accept the node. Nodes have to be added through here as well as the filepath being valid for it to be added to the ship.
 
-[More information is on it's dedicated page]()
+[More information is on it's dedicated page](https://github.com/rwqfsfasxc100/HevLib/wiki/NODE_DEFINITIONS.gd)
 
-### SHIP_NODE_REGISTER.gd
+### [SHIP_NODE_REGISTER.gd]()
 
 This file is used to add nodes to a ship. It allows you to define which nodes a ship type will add by default, if a fallback ship is used and if a specific ship type should be used for it, as well as modifying the position data and properties of the node when being added to the ship. The nodes don't specifically need to be from the same mod, they just have to be present after the initialization stage to be permitted.
 
