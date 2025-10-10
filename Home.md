@@ -9,6 +9,13 @@ Most mods will make use of this functionality, considering the rest of the libra
 
 [Setup and usage instructions can be found on it's dedicated page.](https://github.com/rwqfsfasxc100/HevLib/wiki/EquipmentDriver)
 
+## MenuDriver
+A collection of processes performed to add or modify to menus in the game. Due to the complexity of menu nodes, it currently only provides helpers that create buttons to provide specific data, such as save-specific information.
+
+This currently is used only for save-specific buttons, however if there's any other helper functions you feel would make sense to provide, please open an issue for the request.
+
+[Setup and usage instructions can be found on it's dedicated page.](https://github.com/rwqfsfasxc100/HevLib/wiki/MenuDriver)
+
 ## Pointers
 These are files that group common functions together to be called at any point in a script. Files are located at `res://HevLib/pointers/`, and can be called by using `preload()` or `load()` 
 > [!WARNING]
