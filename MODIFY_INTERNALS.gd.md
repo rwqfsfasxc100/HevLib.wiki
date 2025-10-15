@@ -15,6 +15,9 @@ Data for this file is stored within a single array constant to make retrieval of
   * `crew_count` (type: `int`, default: `0`) - The amount to change currently available crew. Installing equipment with this can cause a little jank however.
   * `crew_morale` (type: `float`, default: `0.0`) - How much to change the morale stability point on the ship. Limits itself between -0.5 and 0.5, if the ship's morale stability point ends up above or below that will be clamped to either maximum or minimum.
   * `mass` (type: `float`, default: `0.0`) - How much to change the ship's mass by. Is a little jank and doesn't display properly on HUDs as of now.
+  * `mass_per_crew` (type: `float`, default: `0.0`) - increases the mass of the equipment for every crew slot that the ship can fit. This dynamically changes when modifying crew numbers
+  * `mass_per_processed_tonne` (type: `float`, default: `0.0`) - adds mass based on how much processed capacity the ship has, at a ratio of `x` kg per tonne of processed storage capacity. Will take into account amorphic holds, and multiply by 6 accordingly
+  * `mass_per_tonne_total_storage_added` (type: `float`, default: `0.0`) - adds mass based on how much storage is added by the equipment, based on the values of `storage_flat`, `storage_ammo`, `storage_nanodrones`, `storage_propellant`, `storage_multi_upper`, and `storage_multi_lower` at a ratio of `x` kg per tonne of storage added. This also works conversely, where any decrease in storage will also decrease mass.
 
 #### Examples
 These examples come from the Industries of Enceladus mod, and should display a majority of uses with the provided options.
