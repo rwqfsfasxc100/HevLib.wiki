@@ -11,7 +11,7 @@ This file stores data in constants, each unique to a specific vessel (for exampl
 
 * `node_definitions` (type: `Dictionary`, default: `{}`) - this is the variable used to define nodes to be added to a ship. It contains data in a very similar manner to `NODE_DEFINITIONS.gd`, with a few minor changes.
 
-Each entry will be the constant name of an entry in `NODE_DEFINITIONS.gd`, and it will contain two entries within a sub-dictionary: `position_data` and `properties`. `position_data` handles the position, rotation and scale values in the same manner, while `properties` handles direct modification of variables of the node and sub-nodes (which can also include positional values if you want to further modify after other operations`)
+Each entry will be the constant name of an entry in `NODE_DEFINITIONS.gd`, and it will contain two entries within a sub-dictionary: `position_data` and `properties`. `position_data` handles the position, rotation and scale values in the same manner, while `properties` handles direct modification of variables of the node and sub-nodes (which can also include positional values if you want to further modify after other operations`). An additional property `parent_node_path` can be used to set the node path to the node which the added node will be a child of, however if not provided or the path is invalid, it'll instead resort to the standard behaviour of adding to the root ship node.
 
 #### Examples
 These examples come from the Industries of Enceladus mod, and have been truncated down to show only necessary functionality.
@@ -62,6 +62,49 @@ const SHIP_TRTL_LCB = {
 	"ship_name":"SHIP_TRTL_LCB",
 	"node_definitions":{
 		"IOE_BAY_AUX_PERSIST":{},
+	}
+}
+```
+
+This third example is used to show the use of `parent_node_path`, where MPUs are being added to the right beak of the Model E.
+```
+const SHIP_EIME = {
+	"ship_name":"SHIP_EIME",
+	"node_definitions":{
+		"IOE_MPU_BULKER":{
+			"parent_node_path":"Beak/Claw Right",
+			"position_data":{
+				"position":[10, 3],
+				"rotation":180
+			},
+			"properties":{
+				"polygon":{
+					"value":[27, -22, 21, -22, -23, -38, -29, -36, -33, -22, -29, -14, 19, 4, 19, 38, 5, 52, -19, 52, -33, -8, -37, -22, -41, -36, -43, -52, -23, -44],
+					"method":"arr2vec2arr"
+				},
+				"MineralProcessingUnit/CollisionPolygon2D/polygon":{
+					"value":[-35, 11, 19, 31, 25, 5, -29, -13],
+					"method":"arr2vec2arr"
+				},
+			}
+		},
+		"IOE_MPU_FURNACE":{
+			"parent_node_path":"Beak/Claw Right",
+			"position_data":{
+				"position":[0, -29],
+				"rotation":180
+			},
+			"properties":{
+				"polygon":{
+					"value":[-53, -84, -25, -72, 3, -60, 17, -54, 9, -50, 3, -54, -27, -54, -35, -42, -17, 48, -8.99999, 56, 3.00001, 56, 9.00001, 48, 9, -14, 3, -18, 9, -24, 17, -18, 17, 56, 7.00001, 68, 7.00001, 78, -15, 62, -21, 58, -43, -42],
+					"method":"arr2vec2arr"
+				},
+				"MineralProcessingUnit/CollisionPolygon2D/polygon":{
+					"value":[-15, 56, 9.00001, 56, 9, -54, -39, -54],
+					"method":"arr2vec2arr"
+				},
+			}
+		},
 	}
 }
 ```
