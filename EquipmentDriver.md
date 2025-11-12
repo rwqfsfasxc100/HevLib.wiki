@@ -76,3 +76,9 @@ This file is used to initiate nodes to be added to vessels with `SHIP_NODE_REGIS
 This file is used to add nodes to a ship. It allows you to define which nodes a ship type will add by default, if a fallback ship is used and if a specific ship type should be used for it, as well as modifying the position data and properties of the node when being added to the ship. The nodes don't specifically need to be from the same mod, they just have to be present after the initialization stage to be permitted.
 
 [More information is on it's dedicated page](https://github.com/rwqfsfasxc100/HevLib/wiki/SHIP_NODE_REGISTER.gd)
+
+### [SHIP_NODE_MODIFY.gd](https://github.com/rwqfsfasxc100/HevLib/wiki/SHIP_NODE_MODIFY.gd)
+
+This file is used to modify nodes of a ship (including other nodes added via other drivers). It uses a similar syntax to previous drivers, however is stup in a manner that requires a different method of writing due to every property having to be modified individually.
+
+[More information is on it's dedicated page](https://github.com/rwqfsfasxc100/HevLib/wiki/SHIP_NODE_MODIFY.gd)
