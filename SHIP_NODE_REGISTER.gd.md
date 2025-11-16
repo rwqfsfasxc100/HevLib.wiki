@@ -1,6 +1,6 @@
 This file is used to define which nodes to add to a specific ship, as well as setting up parent-child relationships for new ships.
 
-This file stores data in constants, each unique to a specific vessel (for example, `const SHIP_TRTL_OCP = {)`). It allows you to provide a handful of settings to handle ship setup, and the rest behaves similarly to [NODE_DEFINITIONS.gd](https://github.com/rwqfsfasxc100/HevLib/wiki/NODE_DEFINITIONS.gd)
+This file stores data in constants, each unique to a specific vessel (for example, `const SHIP_TRTL_OCP = {}`). It allows you to provide a handful of settings to handle ship setup, and the rest behaves similarly to [NODE_DEFINITIONS.gd](https://github.com/rwqfsfasxc100/HevLib/wiki/NODE_DEFINITIONS.gd)
 
 * Required variables - data required to be stored in the constant to allow it to function
   * `ship_name` (type: `String`) - The name of the ship to work on. Must be exactly the same as the ship's `shipName` variable.
@@ -11,7 +11,7 @@ This file stores data in constants, each unique to a specific vessel (for exampl
 
 * `node_definitions` (type: `Dictionary`, default: `{}`) - this is the variable used to define nodes to be added to a ship. It contains data in a very similar manner to `NODE_DEFINITIONS.gd`, with a few minor changes.
 
-Each entry will be the constant name of an entry in `NODE_DEFINITIONS.gd`, and it will contain two entries within a sub-dictionary: `position_data` and `properties`. `position_data` handles the position, rotation and scale values in the same manner, while `properties` handles direct modification of variables of the node and sub-nodes (which can also include positional values if you want to further modify after other operations`). An additional property `parent_node_path` can be used to set the node path to the node which the added node will be a child of, however if not provided or the path is invalid, it'll instead resort to the standard behaviour of adding to the root ship node.
+Each entry will be the constant name of an entry in `NODE_DEFINITIONS.gd`, and it will contain two entries within a sub-dictionary: `position_data` and `properties`. `position_data` handles the position, rotation and scale values in the same manner, while `properties` handles direct modification of variables of the node and sub-nodes (which can also include positional values if you want to further modify after other operations). An additional property `parent_node_path` can be used to set the node path to the node which the added node will be a child of, however if not provided or the path is invalid, it'll instead resort to the standard behaviour of adding to the root ship node.
 
 #### Examples
 These examples come from the Industries of Enceladus mod, and have been truncated down to show only necessary functionality.
